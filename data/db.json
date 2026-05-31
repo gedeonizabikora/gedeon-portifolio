@@ -1,0 +1,306 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "gedeon",
+      "passwordHash": "e5c1bcac08fe881abb2dbda27fdae579b60894ddec8dad0d0e76d8ce08390701",
+      "name": "Gedeon Izabikora",
+      "role": "Full Stack & Vue.js Developer",
+      "email": "gedeonizabikora001@gmail.com",
+      "bio": "I am a highly skilled and passionate Full Stack Developer focused on building clean, interactive, and high-performance web applications using modern technologies like Vue.js, React, Node.js, and Express.",
+      "githubUrl": "https://github.com/gedeonizabikora",
+      "linkedinUrl": "https://linkedin.com/in/gedeonizabikora",
+      "avatar": "/src/assets/images/profile_picture.jpg"
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq-1",
+      "name": "Sarah Jenkins",
+      "email": "sarah.j@techcorp.io",
+      "subject": "Vue.js Enterprise Project",
+      "message": "Hi Gedeon, we loved your portfolio! We have an opening for a frontend role or contract project and we want to discuss your Vue.js experience. Let us know when you are free for a call.",
+      "createdAt": "2026-05-20T16:34:14.548Z",
+      "status": "unread"
+    },
+    {
+      "id": "inq-2",
+      "name": "Alex Rivera",
+      "email": "alex.rivera@designops.co",
+      "subject": "UI/UX Interactive Audit",
+      "message": "Gedeon, your portfolio animations are stellar. Can you help us design a custom glassmorphic layout for our upcoming web portal? Looking forward to your quote!",
+      "createdAt": "2026-05-21T16:34:14.548Z",
+      "status": "unread"
+    }
+  ],
+  "analytics": {
+    "views": [
+      {
+        "id": "v1",
+        "path": "/",
+        "referrer": "Direct",
+        "device": "Desktop",
+        "browser": "Chrome",
+        "timestamp": "2026-05-20T04:34:14.548Z"
+      },
+      {
+        "id": "v2",
+        "path": "/",
+        "referrer": "GitHub",
+        "device": "Desktop",
+        "browser": "Safari",
+        "timestamp": "2026-05-20T16:34:14.549Z"
+      },
+      {
+        "id": "v3",
+        "path": "/",
+        "referrer": "LinkedIn",
+        "device": "Mobile",
+        "browser": "Chrome Mobile",
+        "timestamp": "2026-05-21T04:34:14.549Z"
+      },
+      {
+        "id": "v4",
+        "path": "/",
+        "referrer": "Direct",
+        "device": "Desktop",
+        "browser": "Firefox",
+        "timestamp": "2026-05-21T18:34:14.549Z"
+      },
+      {
+        "id": "v5",
+        "path": "/",
+        "referrer": "Google",
+        "device": "Mobile",
+        "browser": "Safari Mobile",
+        "timestamp": "2026-05-22T02:34:14.549Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://ais-dev-qkbbdqzjwi2ufhuvci2nq4-289350949739.europe-west1.run.app/",
+        "device": "Tablet",
+        "browser": "Chrome",
+        "id": "v-nemma5wzp",
+        "timestamp": "2026-05-22T04:39:08.797Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://ais-dev-qkbbdqzjwi2ufhuvci2nq4-289350949739.europe-west1.run.app/",
+        "device": "Tablet",
+        "browser": "Chrome",
+        "id": "v-0cdxeb703",
+        "timestamp": "2026-05-22T04:39:08.802Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://ais-dev-qkbbdqzjwi2ufhuvci2nq4-289350949739.europe-west1.run.app/",
+        "device": "Tablet",
+        "browser": "Chrome",
+        "id": "v-zytvymhlm",
+        "timestamp": "2026-05-22T04:39:08.976Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://ais-dev-qkbbdqzjwi2ufhuvci2nq4-289350949739.europe-west1.run.app/",
+        "device": "Tablet",
+        "browser": "Chrome",
+        "id": "v-kgzqd87hh",
+        "timestamp": "2026-05-22T04:39:08.978Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://aistudio.google.com/",
+        "device": "Tablet",
+        "browser": "Chrome",
+        "id": "v-1lkmqe2kc",
+        "timestamp": "2026-05-22T04:52:39.303Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://aistudio.google.com/",
+        "device": "Tablet",
+        "browser": "Chrome",
+        "id": "v-wxhxg7ztl",
+        "timestamp": "2026-05-22T04:52:39.305Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://aistudio.google.com/",
+        "device": "Mobile",
+        "browser": "Chrome",
+        "id": "v-97tpotkr7",
+        "timestamp": "2026-05-22T05:03:08.384Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://aistudio.google.com/",
+        "device": "Mobile",
+        "browser": "Chrome",
+        "id": "v-j76jduunq",
+        "timestamp": "2026-05-22T05:03:08.409Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://aistudio.google.com/",
+        "device": "Desktop",
+        "browser": "Chrome",
+        "id": "v-kr0g4j5oq",
+        "timestamp": "2026-05-29T11:30:35.583Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://aistudio.google.com/",
+        "device": "Desktop",
+        "browser": "Chrome",
+        "id": "v-429ctvzga",
+        "timestamp": "2026-05-29T11:30:35.586Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://aistudio.google.com/",
+        "device": "Tablet",
+        "browser": "Chrome",
+        "id": "v-s5h3u70cm",
+        "timestamp": "2026-05-29T11:37:50.553Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://aistudio.google.com/",
+        "device": "Tablet",
+        "browser": "Chrome",
+        "id": "v-k4ag1gl0g",
+        "timestamp": "2026-05-29T11:37:50.558Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://aistudio.google.com/",
+        "device": "Mobile",
+        "browser": "Chrome",
+        "id": "v-o4t3ch19o",
+        "timestamp": "2026-05-29T11:38:18.339Z"
+      },
+      {
+        "path": "/",
+        "referrer": "https://aistudio.google.com/",
+        "device": "Mobile",
+        "browser": "Chrome",
+        "id": "v-sj8fx9mnp",
+        "timestamp": "2026-05-29T11:38:18.343Z"
+      }
+    ],
+    "clicks": [
+      {
+        "id": "c1",
+        "elementId": "view-projects-btn",
+        "text": "View Projects",
+        "page": "/",
+        "timestamp": "2026-05-21T18:34:14.549Z"
+      },
+      {
+        "id": "c2",
+        "elementId": "download-cv-btn",
+        "text": "Download CV",
+        "page": "/",
+        "timestamp": "2026-05-22T02:34:14.549Z"
+      },
+      {
+        "elementId": "nav-link-about",
+        "text": "About",
+        "page": "/",
+        "id": "c-w2try9c2k",
+        "timestamp": "2026-05-22T04:42:16.172Z"
+      },
+      {
+        "elementId": "nav-link-home",
+        "text": "Home",
+        "page": "/",
+        "id": "c-8s0ysyx6v",
+        "timestamp": "2026-05-22T04:42:16.946Z"
+      },
+      {
+        "elementId": "hero-view-projects",
+        "text": "View Projects CTA",
+        "page": "/",
+        "id": "c-vqi19to4c",
+        "timestamp": "2026-05-22T04:42:46.130Z"
+      },
+      {
+        "elementId": "project-p1-demo-click",
+        "text": "Launch mock preview",
+        "page": "/",
+        "id": "c-vkjyzf01s",
+        "timestamp": "2026-05-22T04:42:52.008Z"
+      },
+      {
+        "elementId": "project-p1-demo-click",
+        "text": "Launch mock preview",
+        "page": "/",
+        "id": "c-h4bvln45o",
+        "timestamp": "2026-05-22T04:42:53.002Z"
+      },
+      {
+        "elementId": "project-p1-demo-click",
+        "text": "Launch mock preview",
+        "page": "/",
+        "id": "c-zy1x8gbim",
+        "timestamp": "2026-05-22T04:42:53.260Z"
+      },
+      {
+        "elementId": "project-p1-github",
+        "text": "Explore repository",
+        "page": "/",
+        "id": "c-1ra77lxml",
+        "timestamp": "2026-05-22T04:42:54.807Z"
+      },
+      {
+        "elementId": "theme-toggle",
+        "text": "Toggle Theme",
+        "page": "/",
+        "id": "c-ozxsbg0he",
+        "timestamp": "2026-05-22T04:45:04.172Z"
+      },
+      {
+        "elementId": "nav-auth-open",
+        "text": "Open Auth Modal",
+        "page": "/",
+        "id": "c-ipoxssl2w",
+        "timestamp": "2026-05-22T04:45:04.278Z"
+      },
+      {
+        "elementId": "theme-toggle",
+        "text": "Toggle Theme",
+        "page": "/",
+        "id": "c-wxqgzwcd0",
+        "timestamp": "2026-05-22T04:45:04.281Z"
+      },
+      {
+        "elementId": "theme-toggle",
+        "text": "Toggle Theme",
+        "page": "/",
+        "id": "c-flf55n1za",
+        "timestamp": "2026-05-22T04:54:08.979Z"
+      },
+      {
+        "elementId": "theme-toggle",
+        "text": "Toggle Theme",
+        "page": "/",
+        "id": "c-xi1q74sw3",
+        "timestamp": "2026-05-22T04:54:10.118Z"
+      },
+      {
+        "elementId": "theme-toggle",
+        "text": "Toggle Theme",
+        "page": "/",
+        "id": "c-fr3wjoid1",
+        "timestamp": "2026-05-22T04:54:40.030Z"
+      },
+      {
+        "elementId": "hero-email-link",
+        "text": "Direct mail client",
+        "page": "/",
+        "id": "c-w83mnlrfv",
+        "timestamp": "2026-05-29T11:38:55.440Z"
+      }
+    ]
+  }
+}

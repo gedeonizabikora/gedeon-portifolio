@@ -1,0 +1,6 @@
+{
+  "name": "Gedeon Izabikora Portfolio",
+  "description": "Premium world-class full-stack developer portfolio for Gedeon Izabikora featuring a custom Express API backend, secure contact inquiries database, visitor analytics dashboard, and authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
